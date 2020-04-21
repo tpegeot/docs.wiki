@@ -9,4 +9,5 @@ Joining pdf files with "printing" optimization :
 Creating an empty pdf file : 
 
 `thomas@gentoo ~ % echo "" | ps2pdf -sPAPERSIZE=a4 - empty_pdf_page.pdf`
+
 => see https://unix.stackexchange.com/questions/15992/how-do-i-insert-a-blank-page-into-a-pdf-with-ghostscript-or-pdftk#comment213971_15995
